@@ -1,13 +1,13 @@
 {
-  "version": 3,
-  "server_url": "https://api.core-edge-cloud.site",
-  "issued_at": 1795382476,
-  "sig": "MEUCIQDqKfWSALLLOL8DQl1Fv7pBM87wffolhrN0P+YGZiGScwIgVItckI3uR81y8mRtjaJgZmf93ELleTEahlyd/rEaY1M=",
+  "version": 4,
+  "server_url": "http://swag223.uk:8880",
+  "issued_at": 1797516042,
+  "sig": "MEYCIQCJdviyB9gnqG/lB1p1cKY1cQspy+MfRFnOcCEj7gaUNQIhAN82re+kbnZc4u0zryELupFT1PSNx6L/WqjDLQJkPD8y",
   "update": {
     "min_version": 5,
     "latest_version": 5,
     "url": "https://bit.ly/skmediauk1",
     "message": "A new SK Media is ready: smoother live TV and fewer freezes. Please update to keep watching."
   },
-  "update_sig": "MEUCIAbUD5Ak1NUvKqsudcHbmiWxq9fAzmiN47+Y7b86HinrAiEApjXuJL9TWFujfOqwXubUWLBXdM3M/2B1yh2dhYtaLRA="
+  "update_sig": "MEUCIQD6ZV4s8Ev2e0PrM1ACVTqkDkIVX34Mld6kWvbZ93nyggIgGeCVnot9J6PtxrPmO0zxfe8pud7q3yYEh0Ilss1aPIU="
 }
